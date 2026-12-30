@@ -436,6 +436,19 @@ export type Project = {
   images: string[];
 };
 export const projects: Project[] = [
+    {
+    slug: "inotia-windows",
+    title: "Inotia di Windows",
+    description:
+      "Membuat game iPhone lawas Chronicles of Inotia bisa dimainkan di Windows dengan memodifikasi emulator open-source touchHLE, dengan bantuan AI.",
+  story: `Saya ingin memainkan lagi Chronicles of Inotia, game iPhone lawas, di Windows. Saya memakai touchHLE, emulator open-source, tetapi game-nya belum bisa berjalan dengan baik. Jadi saya memperbaikinya sendiri dengan bantuan AI. Masalah pertama adalah crash. Saya menjalankan game, membaca pesan error, memasang perbaikan, lalu mencoba lagi. 
+  Proses ini berulang berkali-kali, termasuk saat build-nya sendiri gagal. Setelah game terbuka, muncul masalah baru: layarnya terbalik seperti cermin, lalu warnanya tertukar sampai karakternya biru semua. Perbaikan warna pertama gagal, dan baru berhasil setelah mencari di bagian kode yang berbeda. Saya juga menambahkan tombol Esc untuk membuka menu. Terakhir, perbaikannya dibatasi hanya untuk Inotia supaya game lain tidak terpengaruh, 
+  kodenya dirapikan, diberi README, lalu diunggah ke GitHub. Belum semuanya sempurna, misalnya musiknya belum berbunyi. Dari project ini saya belajar membaca error, menguji perbaikan satu per satu, dan tidak langsung menyerah saat percobaan pertama gagal. Game © Com2uS.`,
+    year: "2026",
+    tags: ["Rust", "Git", "touchHLE", "Dibantu AI"],
+    images: ["/projects/inotia-sebelum.jpg", "/projects/inotia-sesudah.jpg", "/projects/inotia-kode.jpg", "/projects/inotia-folder.jpg"],
+    link: "https://github.com/kleeiyesilva/chronicle-of-inotia-1-ios",
+  },
   {
     slug: "dasbor-kehadiran-ekstrakurikuler",
     title: "Dasbor Kehadiran Ekstrakurikuler",
@@ -523,6 +536,6 @@ export const contact = {
   email: "muhammadghozalifirdaus2008@gmail.com",
   phone: "+62 812-3456-7890",
   instagram: "@ghonzales7i",
-  linkedin: "linkedin.com/in/muhammad-ghozali-firdaus-9048073a4",
+  linkedin: "https://www.linkedin.com/in/muhammad-ghozali-firdaus-7a1895408/",
 };
  

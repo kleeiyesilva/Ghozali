@@ -16,7 +16,7 @@ const rows = [
     href: `https://instagram.com/${contact.instagram.replace("@", "")}`,
     icon: AtSign,
   },
-  { label: "LinkedIn", value: contact.linkedin, href: `https://${contact.linkedin}`, icon: Link2 },
+  { label: "LinkedIn", value: contact.linkedin, href: `https://www.linkedin.com/in/muhammad-ghozali-firdaus-7a1895408/}`, icon: Link2 },
 ];
 
 export default function Contact() {
